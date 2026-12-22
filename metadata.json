@@ -1,0 +1,6 @@
+{
+  "name": "JOBET",
+  "description": "منصة ألعاب إلكترونية عربية متكاملة تضم ألعاب Crash وGems Mines وDice وApple Of Fortune مع محفظة إيداع وسحب وحسابات مستخدمين ولوحة تحكم شاملة.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
